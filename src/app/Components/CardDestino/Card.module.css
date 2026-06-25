@@ -1,0 +1,29 @@
+.card {
+    background-color: #222; 
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card__destino {
+    width: 100%;        
+    height: 200px;      
+    object-fit: cover;   
+}
+
+.card__info {
+    padding: 1.5rem;
+}
+
+.card__title {
+    color: #fff;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.card__description {
+    color: #ccc;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
