@@ -1,9 +1,9 @@
 .grid {
     display: flex;
-    flex-wrap: wrap;       /* Se não couber mais na linha, joga para baixo */
-    gap: 2rem;             /* Isso cria o espaço perfeito ENTRE os cards */
-    padding: 2rem;         /* Afasta os cards das bordas da tela */
-    justify-content: center; /* Centraliza os cards na tela */
+    flex-wrap: wrap;       
+    gap: 2rem;             
+    padding: 2rem;         
+    justify-content: center; 
     max-width: 1200px;
-    margin: 0 auto;        /* Centraliza o bloco todo do grid */
+    margin: 0 auto;        
 }
